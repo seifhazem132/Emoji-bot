@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Emoji Bot</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0d0f;
+    --surface: #16161a;
+    --border: #2a2a35;
+    --accent: #7c6af7;
+    --accent2: #6af7c8;
+    --text: #e8e8f0;
+    --muted: #7878a0;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Sora', sans-serif;
+    min-height: 100vh;
+    padding: 0 1rem;
+  }
+  .noise {
+    position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    opacity: 0.4;
+  }
+  .glow {
+    position: fixed; top: -200px; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 400px; border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(106,247,200,0.1) 0%, transparent 70%);
+    pointer-events: none; z-index: 0;
+  }
+  .container {
+    position: relative; z-index: 1;
+    max-width: 760px; margin: 0 auto;
+    padding: 4rem 0 6rem;
+  }
+  header {
+    display: flex; align-items: center; gap: 1rem;
+    margin-bottom: 3.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .emoji-badge {
+    font-size: 2.5rem; line-height: 1;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 0.5rem 0.75rem;
+  }
+  .header-text h1 {
+    font-size: 1.6rem; font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .header-text span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem; color: var(--accent2);
+    text-transform: uppercase; letter-spacing: 0.1em;
+  }
+  .meta {
+    margin-bottom: 2.5rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem; color: var(--muted);
+    display: flex; gap: 2rem;
+  }
+  .meta span { display: flex; align-items: center; gap: 0.4rem; }
+  .meta span::before { content: '—'; }
+  section {
+    margin-bottom: 2.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.75rem 2rem;
+    transition: border-color 0.3s;
+  }
+  section:hover { border-color: var(--accent2); }
+  section h2 {
+    font-size: 1rem; font-weight: 600;
+    color: var(--accent2);
+    margin-bottom: 1rem;
+    display: flex; align-items: center; gap: 0.5rem;
+  }
+  section h2::before {
+    content: attr(data-num);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem; color: var(--muted);
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.2rem 0.5rem;
+  }
+  section p, section li {
+    font-size: 0.92rem; line-height: 1.8;
+    color: #b0b0c8; margin-bottom: 0.5rem;
+  }
+  section ul { padding-left: 1.25rem; }
+  section li::marker { color: var(--accent2); }
+  footer {
+    text-align: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem; color: var(--muted);
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<div class="glow"></div>
+<div class="container">
+  <header>
+    <div class="emoji-badge">🔒</div>
+    <div class="header-text">
+      <span>Discord Bot</span>
+      <h1>Privacy Policy</h1>
+    </div>
+  </header>
+
+  <div class="meta">
+    <span>Emoji Bot</span>
+    <span>Effective: May 2026</span>
+  </div>
+
+  <section>
+    <h2 data-num="01">Introduction</h2>
+    <p>This Privacy Policy explains how Emoji Bot collects, uses, and protects information when you use our Discord bot. We are committed to protecting your privacy.</p>
+  </section>
+
+  <section>
+    <h2 data-num="02">Information We Collect</h2>
+    <p>Emoji Bot may collect the following data to function properly:</p>
+    <ul>
+      <li>Discord Server (Guild) IDs — to identify which server the bot is operating in</li>
+      <li>Discord User IDs — to process commands and interactions</li>
+      <li>Message content related to bot commands only</li>
+      <li>Channel IDs — where commands are executed</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 data-num="03">How We Use the Data</h2>
+    <p>The data collected is used solely to:</p>
+    <ul>
+      <li>Provide and improve the bot's features and functionality</li>
+      <li>Respond to user commands and interactions</li>
+      <li>Maintain bot settings per server</li>
+      <li>Prevent abuse and ensure service stability</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 data-num="04">Data Sharing</h2>
+    <p>We do not sell, trade, or share your data with any third parties. Data is never used for advertising or marketing purposes.</p>
+  </section>
+
+  <section>
+    <h2 data-num="05">Data Retention</h2>
+    <p>Data is retained only as long as necessary to provide the service. When the bot is removed from a server, associated server data is deleted. You may request deletion of your data at any time by contacting us.</p>
+  </section>
+
+  <section>
+    <h2 data-num="06">Security</h2>
+    <p>We take reasonable measures to protect collected data from unauthorized access, loss, or misuse. However, no method of transmission over the internet is 100% secure.</p>
+  </section>
+
+  <section>
+    <h2 data-num="07">Children's Privacy</h2>
+    <p>Emoji Bot is not directed at children under the age of 13. We do not knowingly collect personal information from children. Discord itself requires users to be at least 13 years old.</p>
+  </section>
+
+  <section>
+    <h2 data-num="08">Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. Continued use of the bot after changes constitutes acceptance of the new policy.</p>
+  </section>
+
+  <section>
+    <h2 data-num="09">Contact</h2>
+    <p>If you have any questions or concerns about this Privacy Policy or your data, please contact us through our Discord support server.</p>
+  </section>
+
+  <footer>© 2026 Emoji Bot · All rights reserved</footer>
+</div>
+</body>
+</html>
